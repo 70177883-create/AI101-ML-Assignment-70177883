@@ -19,7 +19,7 @@
 
 ## Dataset Links
 
-- Task A1 (Breast Cancer): sklearn.datasets.load_breast_cancer
+- Task A1 (Breast Cancer - UCI ID 17): https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic | sklearn.datasets.load_breast_cancer()
 - Task A2 (Concrete Compressive Strength): https://archive.ics.uci.edu/dataset/165/concrete+compressive+strength
 - Task A3 (Dry Bean Dataset - UCI ID 602): https://archive.ics.uci.edu/dataset/602/dry+bean+dataset | from ucimlrepo import fetch_ucirepo; dry_bean = fetch_ucirepo(id=602)
 - Task B1 (Fake Job Postings): fake_job_postings.csv (Kaggle: https://www.kaggle.com/datasets/shivamb/real-or-fake-fake-jobposting-prediction)
