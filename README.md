@@ -31,8 +31,8 @@
   
 ## Links 
 
-- **A1 Notebook** (`A1_Notebook.ipynb`): https://github.com/70177883-create/AI101-ML-Assignment-70177883/blob/main/A1_Notebook.ipynb
-- **A1 Report** (`A1_report_70177883.pdf`): https://github.com/70177883-create/AI101-ML-Assignment-70177883/blob/main/A1_report_70177883.pdf
+- **A1 Notebook** [A1_Notebook.ipynb](https://github.com/70177883-create/AI101-ML-Assignment-70177883/blob/main/A1_Notebook.ipynb)
+- **A1 Report** [A1_report_70177883.pdf](https://github.com/70177883-create/AI101-ML-Assignment-70177883/blob/main/A1_report_70177883.pdf)
 - **A2 notebook:** [A2_Notebook.ipynb](https://github.com/70177883-create/AI101-ML-Assignment-70177883/blob/main/A2_Concrete_Strength/A2_Notebook.ipynb)
 - **A2 report:** [A2_Concrete_Strength.pdf](https://github.com/70177883-create/AI101-ML-Assignment-70177883/blob/main/A2_Concrete_Strength/report/A2_Concrete_Strength.pdf)
 - **A3 notebook:** [A3_Notebook.ipynb](https://github.com/70177883-create/AI101-ML-Assignment-70177883/blob/main/B3_dry_bean_varieties/A3_Notebook.ipynb)
