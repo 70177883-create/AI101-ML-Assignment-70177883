@@ -59,4 +59,4 @@ Install the packages listed in requirements.txt and run each notebook from top t
 - **C2 notebook:** [C2_notebook.ipynb](https://github.com/70177883-create/AI101-ML-Assignment-70177883/blob/main/C2_%20News_Summarisation/C2_notebook.ipynb)
 - **C2 report:** [C2_news_summarisation.pdf](https://github.com/70177883-create/AI101-ML-Assignment-70177883/blob/main/C2_%20News_Summarisation/report/C2_news_summarisation.pdf)
 - **C3 notebook:** [C3_Notebook.ipynb](https://github.com/70177883-create/AI101-ML-Assignment-70177883/blob/main/C3_Image_Captioning/C3_Notebook.ipynb)
-- **C3 report:** [70177883_C3_Report.pdf](https://github.com/70177883-create/AI101-ML-Assignment-70177883/blob/main/C3_Image_Captioning/report/C3_Report.pdf)
+- **C3 report:** [C3_Report.pdf](https://github.com/70177883-create/AI101-ML-Assignment-
