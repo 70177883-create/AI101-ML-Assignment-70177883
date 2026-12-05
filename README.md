@@ -35,7 +35,6 @@
 - **A2 notebook:** [A2_Notebook.ipynb](https://github.com/70177883-create/AI101-ML-Assignment-70177883/blob/main/A2_Concrete_Strength/A2_Notebook.ipynb)
 - **A2 report:** [A2_Concrete_Strength.pdf](https://github.com/70177883-create/AI101-ML-Assignment-70177883/blob/main/A2_Concrete_Strength/report/A2_Concrete_Strength.pdf)
 - **A3 notebook:** [A3_Notebook.ipynb](https://github.com/70177883-create/AI101-ML-Assignment-70177883/blob/main/A3_dry_bean_varieties/A3_Notebook.ipynb)
-Agar link mein folder ka naam `A3_Breast_Cancer` ya `A3_Dry_Bean` (ya root folder) likha tha, to isi wajah se open nahi ho raha tha — folder ka exact naam `A3_dry_bean_varieties` (small letters mein) hona chahiye[cite: 23].
 - **A3 report:** [B3__Dry_Bean_Varieties.pdf](https://github.com/70177883-create/AI101-ML-Assignment-70177883/blob/main/A3_dry_bean_varieties/report/B3__Dry_Bean_Varieties.pdf)
 - **B1 notebook:** [B1_Notebook.ipynb](https://github.com/70177883-create/AI101-ML-Assignment-70177883/blob/main/B1_Fake_Job_Postings/B1_Notebook.ipynb)
 - **B1 report:** [B1_fake_job_postings.pdf](https://github.com/70177883-create/AI101-ML-Assignment-70177883/blob/main/B1_Fake_Job_Postings/report/B1_fake_job_postings.pdf)
