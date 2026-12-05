@@ -20,7 +20,7 @@
 ## Links 
 
 - **A1 notebook:** [A1_Notebook.ipynb](https://github.com/70177883-create/AI101-ML-Assignment-70177883/blob/main/A1_Breast_Cancer/A1_Notebook.ipynb)
-- **A1 report:** [A1_Report_70177883.pdf](https://github.com/70177883-create/AI101-ML-Assignment-70177883/blob/main/A1_Breast_Cancer/report/70177883_A1_Report.pdf)
+- **A1 report:** [A1_Report_70177883.pdf](https://github.com/70177883-create/AI101-ML-Assignment-70177883/blob/main/A1_Breast_Cancer/report/A1_Report_70177883.pdf)
 - **A2 notebook:** [A2_Notebook.ipynb](https://github.com/70177883-create/AI101-ML-Assignment-70177883/blob/main/A2_Concrete_Strength/A2_Notebook.ipynb)
 - **A2 report:** [A2_Concrete_Strength.pdf](https://github.com/70177883-create/AI101-ML-Assignment-70177883/blob/main/A2_Concrete_Strength/report/A2_Concrete_Strength.pdf)
 - **A3 notebook:** [A3_Notebook.ipynb](https://github.com/70177883-create/AI101-ML-Assignment-70177883/blob/main/B3_dry_bean_varieties/A3_Notebook.ipynb)
@@ -36,7 +36,7 @@
 - **C2 notebook:** [C2_notebook.ipynb](https://github.com/70177883-create/AI101-ML-Assignment-70177883/blob/main/C2_%20News_Summarisation/C2_notebook.ipynb)
 - **C2 report:** [C2_news_summarisation.pdf](https://github.com/70177883-create/AI101-ML-Assignment-70177883/blob/main/C2_%20News_Summarisation/report/C2_news_summarisation.pdf)
 - **C3 notebook:** [C3_Notebook.ipynb](https://github.com/70177883-create/AI101-ML-Assignment-70177883/blob/main/C3_Image_Captioning/C3_Notebook.ipynb)
--**C3 report:** [C3_report.pdf](https://github.com/70177883-create/AI101-ML-Assignment-70177883/blob/main/C3_Image_Captioning/report/C3_report.pdf)
+- **C3 report:** [C3_report.pdf](https://github.com/70177883-create/AI101-ML-Assignment-70177883/blob/main/C3_Image_Captioning/report/C3_report.pdf)
 
 
 ## How to run
