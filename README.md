@@ -35,7 +35,7 @@
 - C2 notebook: C2_ News_Summarisation/C2_notebook.ipynb
 - C2 report: C2_ News_Summarisation/report/C2_news_summarisation.pdf
 - C3 notebook: C3_Image_Captioning/C3_Notebook.ipynb
-- C3 report: C3_Image_Captioning/report/70177883_C3_Report.pdf
+- C3 report: C3_Image_Captioning/report/C3_Report.pdf
 
 ## How to run
 Install the packages listed in requirements.txt and run each notebook from top to bottom (Google Colab or Jupyter). Dataset download instructions are in each task folder's data/README.md.
