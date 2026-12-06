@@ -1,11 +1,7 @@
-# Python & Jupyter Artifacts
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
+# Jupyter Notebook & Google Colab
 .ipynb_checkpoints/
-*/.ipynb_checkpoints/
+/.ipynb_checkpoints/
+*.nbconvert.ipynb
 
 # Virtual Environments
 venv/
@@ -15,13 +11,16 @@ env/
 # Downloaded Datasets & Local Caches (Re-fetched automatically by notebooks)
 data/
 */data/
+!data/README.md
+!*/data/README.md
 datasets/
-flickr8k/
 *.zip
 *.tar.gz
 *.NNA
 *.csv
 *.tsv
+*.xls
+*.xlsx
 *.parquet
 scikit_learn_data/
 
