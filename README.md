@@ -22,12 +22,12 @@
 - Task A1 (Breast Cancer - UCI ID 17): https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic | sklearn.datasets.load_breast_cancer()
 - Task A2 (Concrete Compressive Strength): https://archive.ics.uci.edu/dataset/165/concrete+compressive+strength
 - Task A3 (Dry Bean Dataset - UCI ID 602): https://archive.ics.uci.edu/dataset/602/dry+bean+dataset | from ucimlrepo import fetch_ucirepo; dry_bean = fetch_ucirepo(id=602)
-- Task B1 (Fake Job Postings): fake_job_postings.csv (Kaggle: https://www.kaggle.com/datasets/shivamb/real-or-fake-fake-jobposting-prediction)
+- Task B1 (Fake Job Postings):https://www.kaggle.com/datasets/shivamb/real-or-fake-fake-jobposting-prediction
 - Task B2 (Wine Reviews): https://www.kaggle.com/datasets/zynicide/wine-reviews
 - Task B3 (Women's E-Commerce Clothing Reviews): https://www.kaggle.com/datasets/nicapotato/womens-ecommerce-clothing-reviews
 - Task C1 (OPUS-100 English-Urdu): https://huggingface.co/datasets/Helsinki-NLP/opus-100
-- Task C2 (BBC News / XSum): https://huggingface.co/datasets/EdinburghNLP/xsum | Kaggle BBC Summary: https://www.kaggle.com/datasets/pariza/bbc-news-summary
-- Task C3 (Flickr8k Image Captioning): https://www.kaggle.com/datasets/adityajn105/flickr8k | kaggle datasets download -d adityajn105/flickr8k --unzip -p /content/flickr8k
+- Task C2 ( XSum): https://huggingface.co/datasets/EdinburghNLP/xsum 
+- Task C3 (Flickr8k Image Captioning): https://www.kaggle.com/datasets/adityajn105/flickr8k 
   
 ## Links 
 - **Task A1 Notebook:** (`A1_Notebook.ipynb`): [A1_Notebook.ipynb](https://github.com/70177883-create/AI101-ML-Assignment-70177883/blob/main/A1_breast_cancer/A1_Notebook.ipynb)
